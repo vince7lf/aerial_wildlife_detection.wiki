@@ -1,6 +1,6 @@
 # Relations de la table labelclass (AIDE+MELCC) 
 
-![labelclass_MELCC](https://github.com/vince7lf/aerial_wildlife_detection/blob/manage_labels/doc/figures/AIDE%2BMELCC_labelclass.png)
+![labelclass_MELCC](https://github.com/vince7lf/aerial_wildlife_detection/blob/manage_labels/doc/figures/AIDE_MELCC_labelclass.png)
 
 ## labelclass
 COLUMN_NAME               | TYPE_NAME   | MANDATORY | DEFAULT | REMARKS
